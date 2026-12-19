@@ -1,6 +1,6 @@
 'use strict';
 
-const DEFAULT_LIMIT = 3;
+const DEFAULT_LIMIT = 5;
 
 class RetryQueue {
   constructor(limit = DEFAULT_LIMIT) {
