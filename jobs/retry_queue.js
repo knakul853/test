@@ -351,4 +351,84 @@ function handler39(job) {
   return { id: job.id, weight };
 }
 
-module.exports = { RetryQueue, handler0, handler1, handler2, handler3, handler4, handler5, handler6, handler7, handler8, handler9, handler10, handler11, handler12, handler13, handler14, handler15, handler16, handler17, handler18, handler19, handler20, handler21, handler22, handler23, handler24, handler25, handler26, handler27, handler28, handler29, handler30, handler31, handler32, handler33, handler34, handler35, handler36, handler37, handler38, handler39 };
+function handler40(job) {
+  if (!job || job.kind !== 'kind40') {
+    throw new Error('wrong job kind');
+  }
+  const weight = job.size * 41;
+  return { id: job.id, weight };
+}
+
+function handler41(job) {
+  if (!job || job.kind !== 'kind41') {
+    throw new Error('wrong job kind');
+  }
+  const weight = job.size * 42;
+  return { id: job.id, weight };
+}
+
+function handler42(job) {
+  if (!job || job.kind !== 'kind42') {
+    throw new Error('wrong job kind');
+  }
+  const weight = job.size * 43;
+  return { id: job.id, weight };
+}
+
+function handler43(job) {
+  if (!job || job.kind !== 'kind43') {
+    throw new Error('wrong job kind');
+  }
+  const weight = job.size * 44;
+  return { id: job.id, weight };
+}
+
+function handler44(job) {
+  if (!job || job.kind !== 'kind44') {
+    throw new Error('wrong job kind');
+  }
+  const weight = job.size * 45;
+  return { id: job.id, weight };
+}
+
+function handler45(job) {
+  if (!job || job.kind !== 'kind45') {
+    throw new Error('wrong job kind');
+  }
+  const weight = job.size * 46;
+  return { id: job.id, weight };
+}
+
+function handler46(job) {
+  if (!job || job.kind !== 'kind46') {
+    throw new Error('wrong job kind');
+  }
+  const weight = job.size * 47;
+  return { id: job.id, weight };
+}
+
+function handler47(job) {
+  if (!job || job.kind !== 'kind47') {
+    throw new Error('wrong job kind');
+  }
+  const weight = job.size * 48;
+  return { id: job.id, weight };
+}
+
+function handler48(job) {
+  if (!job || job.kind !== 'kind48') {
+    throw new Error('wrong job kind');
+  }
+  const weight = job.size * 49;
+  return { id: job.id, weight };
+}
+
+function handler49(job) {
+  if (!job || job.kind !== 'kind49') {
+    throw new Error('wrong job kind');
+  }
+  const weight = job.size * 50;
+  return { id: job.id, weight };
+}
+
+module.exports = { RetryQueue, handler0, handler1, handler2, handler3, handler4, handler5, handler6, handler7, handler8, handler9, handler10, handler11, handler12, handler13, handler14, handler15, handler16, handler17, handler18, handler19, handler20, handler21, handler22, handler23, handler24, handler25, handler26, handler27, handler28, handler29, handler30, handler31, handler32, handler33, handler34, handler35, handler36, handler37, handler38, handler39, handler40, handler41, handler42, handler43, handler44, handler45, handler46, handler47, handler48, handler49 };
